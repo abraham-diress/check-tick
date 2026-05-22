@@ -27,20 +27,20 @@ jobs:
           
       - name: Commit changes
         run: |
-          git config --local user.email "mazipanneh@gmail.com"
-          git config --local user.name "mazipan"
+          git config --local user.email "abraham.diress.codes@gmail.com"
+          git config --local user.name "abraham"
           git add -A
           
-          arr[0]="chore(bot): 😂 auto commit"
-          arr[1]="chore(bot): 😱 auto commit"
-          arr[2]="chore(bot): 👿 auto commit"
-          arr[3]="chore(bot): 💩 auto commit"
-          arr[4]="chore(bot): 🙏 auto commit"
-          arr[5]="chore(bot): 🙈 auto commit"
-          arr[6]="chore(bot): 🐐 auto commit"
-          arr[7]="chore(bot): 🤖 auto commit"
-          arr[8]="chore(bot): 🟩 auto commit"
-          arr[9]="chore(bot): 👻 auto commit"
+          arr[0]="chore(bot):  Update files"
+          arr[1]="chore(bot):  Change commit"
+          arr[2]="chore(bot):  Link hook"
+          arr[3]="chore(bot):  Change font"
+          arr[4]="chore(bot):  Update files"
+          arr[5]="chore(bot):  Update files"
+          arr[6]="chore(bot):  Update files"
+          arr[7]="chore(bot):  Update files"
+          arr[8]="chore(bot):  Update files"
+          arr[9]="chore(bot):  Update files"
           
           rand=$[$RANDOM % ${#arr[@]}]
           
